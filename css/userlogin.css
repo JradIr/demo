@@ -1,0 +1,45 @@
+body {
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+button {
+  background: #222;
+  color: #fff;
+  border: none;
+}
+button:hover {
+  background: #444;
+}
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #222;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  z-index: 1000;
+  opacity: 0.95;
+}
+.popup.success {
+  background: #2e7d32; /* dark green */
+}
+.popup.error {
+  background: #c62828; /* dark red */
+}

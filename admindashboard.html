@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admindashboard.css">
+</head>
+<body>
+  <header>
+    <h2>Admin Dashboard</h2>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#" onclick="showAdminPage('reports')">Reports</a></li>
+        <li><a href="#" onclick="showAdminPage('schedules')">Schedules</a></li>
+        <li><a href="#" onclick="showAdminPage('patients')">Patient Records</a></li>
+        <li><a href="adminlogin.html" onclick="logout()">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="admin-reports" class="admin-section">
+      <h3>Reports</h3>
+      <div id="reportsList"></div>
+    </section>
+
+    <section id="admin-schedules" class="admin-section" style="display:none;">
+      <h3>Schedules</h3>
+      <div id="schedulesList"></div>
+    </section>
+
+    <section id="admin-patients" class="admin-section" style="display:none;">
+      <h3>Patient Records</h3>
+      <div id="patientsList"></div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
